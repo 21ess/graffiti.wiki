@@ -4,7 +4,7 @@
   - [世界观](https://github.com/21ess/graffiti/wiki/tuya_shijieguan)
 - 玩法
   - [基础草案](https://github.com/21ess/graffiti/wiki/GDD) 
-  - 系统射击
+  - 系统设计
   - 数值设计
   - 战斗设计
 - 艺术风格
