@@ -5,7 +5,7 @@
 - 玩法
   - [基础草案](https://github.com/21ess/graffiti/wiki/GDD) 
   - 系统设计
-  --[格子](https://github.com/21ess/graffiti/wiki/tuya_gezi)
+  [格子](https://github.com/21ess/graffiti/wiki/tuya_gezi)
   - 数值设计
   - 战斗设计
 - 艺术风格
